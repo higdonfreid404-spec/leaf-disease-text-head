@@ -1,0 +1,247 @@
+{
+ "classes": [
+  {
+   "id": 0,
+   "name": "apple leaf with apple scab",
+   "phrases": [
+    "velvety olive to brown spots",
+    "olive-green to black spots with feathery margins",
+    "dark scabby spots on a deformed leaf"
+   ]
+  },
+  {
+   "id": 1,
+   "name": "healthy apple leaf",
+   "phrases": [
+    "healthy green leaf tissue"
+   ]
+  },
+  {
+   "id": 2,
+   "name": "apple leaf with cedar apple rust",
+   "phrases": [
+    "orange-yellow spots with a reddish border",
+    "small greenish-yellow spots",
+    "raised black dots in the center of orange spots"
+   ]
+  },
+  {
+   "id": 3,
+   "name": "healthy bell pepper leaf",
+   "phrases": [
+    "healthy green leaf tissue"
+   ]
+  },
+  {
+   "id": 4,
+   "name": "bell pepper leaf with bacterial leaf spot",
+   "phrases": [
+    "small water-soaked spots",
+    "tan to brown greasy-looking spots",
+    "round brown spots with a dark edge"
+   ]
+  },
+  {
+   "id": 5,
+   "name": "healthy blueberry leaf",
+   "phrases": [
+    "healthy green leaf tissue"
+   ]
+  },
+  {
+   "id": 6,
+   "name": "healthy cherry leaf",
+   "phrases": [
+    "healthy green leaf tissue"
+   ]
+  },
+  {
+   "id": 7,
+   "name": "corn leaf with gray leaf spot",
+   "phrases": [
+    "rectangular gray to tan lesions limited by the veins",
+    "long narrow lesions running parallel between the veins",
+    "small tan spots with yellow margins"
+   ]
+  },
+  {
+   "id": 8,
+   "name": "corn leaf with northern corn leaf blight",
+   "phrases": [
+    "long canoe-shaped tan lesions",
+    "cigar-shaped lesions with gray-green margins",
+    "large lesions merging across the leaf"
+   ]
+  },
+  {
+   "id": 9,
+   "name": "corn leaf with common rust",
+   "phrases": [
+    "brick-red powdery pustules",
+    "rust-colored to dark brown elongated pustules on both leaf surfaces",
+    "pale chlorotic flecks"
+   ]
+  },
+  {
+   "id": 10,
+   "name": "healthy peach leaf",
+   "phrases": [
+    "healthy green leaf tissue"
+   ]
+  },
+  {
+   "id": 11,
+   "name": "healthy potato leaf",
+   "phrases": [
+    "healthy green leaf tissue"
+   ]
+  },
+  {
+   "id": 12,
+   "name": "potato leaf with early blight",
+   "phrases": [
+    "round brown spots with target-like rings",
+    "angular dark brown lesions limited by the veins",
+    "brown lesions merging across the leaf"
+   ]
+  },
+  {
+   "id": 13,
+   "name": "potato leaf with late blight",
+   "phrases": [
+    "pale to dark green water-soaked spots at the leaf tips",
+    "large irregular olive to brown lesions not limited by the veins",
+    "dark greasy-looking lesions"
+   ]
+  },
+  {
+   "id": 14,
+   "name": "healthy raspberry leaf",
+   "phrases": [
+    "healthy green leaf tissue"
+   ]
+  },
+  {
+   "id": 15,
+   "name": "healthy soybean leaf",
+   "phrases": [
+    "healthy green leaf tissue"
+   ]
+  },
+  {
+   "id": 16,
+   "name": "healthy soybean leaf",
+   "phrases": [
+    "healthy green leaf tissue"
+   ]
+  },
+  {
+   "id": 17,
+   "name": "squash leaf with powdery mildew",
+   "phrases": [
+    "white powdery growth like talc on the leaf surface",
+    "pale yellow spots on older leaves",
+    "large white blotches covering the leaf"
+   ]
+  },
+  {
+   "id": 18,
+   "name": "healthy strawberry leaf",
+   "phrases": [
+    "healthy green leaf tissue"
+   ]
+  },
+  {
+   "id": 19,
+   "name": "tomato leaf with early blight",
+   "phrases": [
+    "brown to black lesions with concentric rings",
+    "yellow chlorotic tissue around lesions"
+   ]
+  },
+  {
+   "id": 20,
+   "name": "tomato leaf with septoria leaf spot",
+   "phrases": [
+    "small circular spots with dark margins and pale centers",
+    "yellow tissue around and between spots"
+   ]
+  },
+  {
+   "id": 21,
+   "name": "healthy tomato leaf",
+   "phrases": [
+    "healthy green leaf tissue"
+   ]
+  },
+  {
+   "id": 22,
+   "name": "tomato leaf with bacterial spot",
+   "phrases": [
+    "small angular water-soaked spots with yellow haloes",
+    "spots darkening to brownish-red",
+    "extensive leaf yellowing"
+   ]
+  },
+  {
+   "id": 23,
+   "name": "tomato leaf with late blight",
+   "phrases": [
+    "water-soaked, dark, greasy tissue",
+    "pale green or grey margin around lesions"
+   ]
+  },
+  {
+   "id": 24,
+   "name": "tomato leaf with mosaic virus",
+   "phrases": [
+    "light and dark green mosaic mottling",
+    "raised blister-like dark green areas",
+    "distorted fern-like leaves"
+   ]
+  },
+  {
+   "id": 25,
+   "name": "tomato leaf with yellow leaf curl virus",
+   "phrases": [
+    "small leaves curling upward",
+    "yellowing between the veins and along the leaf margins",
+    "crumpled leaves"
+   ]
+  },
+  {
+   "id": 26,
+   "name": "tomato leaf with leaf mold",
+   "phrases": [
+    "pale green or yellow spots on the upper leaf surface",
+    "olive-green mold",
+    "curling, withering leaves"
+   ]
+  },
+  {
+   "id": 27,
+   "name": "tomato leaf with two-spotted spider mites",
+   "phrases": [
+    "yellowish to bronze stippling",
+    "fine white to yellow speckles",
+    "fine webbing on the leaf"
+   ]
+  },
+  {
+   "id": 28,
+   "name": "healthy grape leaf",
+   "phrases": [
+    "healthy green leaf tissue"
+   ]
+  },
+  {
+   "id": 29,
+   "name": "grape leaf with black rot",
+   "phrases": [
+    "reddish-brown circular spots",
+    "spots with dark margins and light brown centers",
+    "tiny black dots within the spots"
+   ]
+  }
+ ]
+}
