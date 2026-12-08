@@ -1,6 +1,6 @@
-# Leaf-level plant disease detection with a text-initialized recognition head and in-image aggregation
+# Text-initialized recognition and in-image aggregation for plant leaf disease detection
 
-Code for *Leaf-level plant disease detection in field photographs with a text-initialized recognition head and in-image aggregation*.
+Code for *Text-initialized recognition and in-image aggregation for plant leaf disease detection*.
 
 ## Setup
 
